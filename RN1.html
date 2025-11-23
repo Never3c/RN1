@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>quran-learning-site — Package Info</title>
+    <style>
+        body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial; line-height:1.6; padding:24px; color:#111 }
+        header { border-bottom:1px solid #e6e6e6; margin-bottom:20px; padding-bottom:12px }
+        h1 { margin:0 0 6px 0; font-size:1.6rem }
+        h2 { margin:18px 0 8px 0; font-size:1.15rem }
+        .meta { color:#555; margin-bottom:8px }
+        section { margin-bottom:16px }
+        dl { display:grid; grid-template-columns:200px 1fr; gap:6px 14px; }
+        dt { font-weight:600; color:#333 }
+        dd { margin:0 0 6px 0; color:#222 }
+        ul { margin:6px 0 12px 20px }
+        table { border-collapse:collapse; width:100%; max-width:900px; margin-top:8px }
+        th, td { text-align:left; padding:6px 8px; border:1px solid #eee; font-family:monospace; font-size:0.95rem }
+        code { background:#f7f7f7; padding:2px 6px; border-radius:4px; font-family:monospace }
+        pre { background:#fafafa; padding:10px; border-radius:6px; overflow:auto; border:1px solid #f0f0f0 }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>quran-learning-site <small style="font-size:0.8em">v1.0.0</small></h1>
+        <div class="meta">A professional, production-ready Quran learning web application with verse audio, translation, lesson routing, i18n support, automated testing, CI-friendly scripts and extensive developer tooling</div>
+        <div class="meta"><strong>Private:</strong> true &nbsp;•&nbsp; <strong>License:</strong> MIT</div>
+    </header>
+
+    <section>
+        <h2>Basic</h2>
+        <dl>
+            <dt>homepage</dt><dd><a href="https://example.com/quran-learning-site">https://example.com/quran-learning-site</a></dd>
+            <dt>keywords</dt>
+            <dd>
+                <ul>
+                    <li>quran</li><li>learning</li><li>education</li><li>audio</li><li>translation</li>
+                    <li>react</li><li>vite</li><li>accessibility</li><li>i18n</li><li>e-learning</li>
+                </ul>
+            </dd>
+            <dt>engines</dt>
+            <dd>
+                <ul>
+                    <li>node: &gt;=16.0.0</li>
+                    <li>npm: &gt;=8.0.0</li>
+                </ul>
+            </dd>
+            <dt>os</dt>
+            <dd>
+                <ul>
+                    <li>darwin</li><li>linux</li><li>win32</li>
+                </ul>
+            </dd>
+            <dt>sideEffects</dt><dd>false</dd>
+            <dt>files</dt>
+            <dd>
+                <ul>
+                    <li>dist</li><li>src</li><li>public</li>
+                </ul>
+            </dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Repository & Bugs</h2>
+        <dl>
+            <dt>repository</dt>
+            <dd>
+                <div>type: git</div>
+                <div>url: <a href="https://github.com/your-org/quran-learning-site.git">https://github.com/your-org/quran-learning-site.git</a></div>
+            </dd>
+            <dt>bugs</dt>
+            <dd><a href="https://github.com/your-org/quran-learning-site/issues">https://github.com/your-org/quran-learning-site/issues</a></dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Author & Contributors</h2>
+        <dl>
+            <dt>author</dt>
+            <dd>
+                <div>Name: Your Organization or Name</div>
+                <div>Email: <a href="mailto:devs@example.com">devs@example.com</a></div>
+                <div>URL: <a href="https://example.com">https://example.com</a></div>
+            </dd>
+            <dt>contributors</dt>
+            <dd>
+                <ul>
+                    <li>Lead Developer — <a href="mailto:lead@example.com">lead@example.com</a> — <a href="https://example.com/team/lead">team page</a></li>
+                    <li>Frontend Engineer — <a href="mailto:frontend@example.com">frontend@example.com</a></li>
+                </ul>
+            </dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Funding</h2>
+        <ul>
+            <li>individual — <a href="https://example.com/donate">https://example.com/donate</a></li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Scripts</h2>
+        <table>
+            <thead><tr><th>script</th><th>command</th></tr></thead>
+            <tbody>
+                <tr><td>dev</td><td>vite</td></tr>
+                <tr><td>start</td><td>vite</td></tr>
+                <tr><td>build</td><td>vite build</td></tr>
+                <tr><td>build:staging</td><td>cross-env NODE_ENV=staging vite build --mode staging</td></tr>
+                <tr><td>build:prod</td><td>cross-env NODE_ENV=production vite build --mode production</td></tr>
+                <tr><td>preview</td><td>vite preview</td></tr>
+                <tr><td>clean</td><td>rimraf dist .cache</td></tr>
+                <tr><td>lint</td><td>eslint "src/**/*.{js,jsx,ts,tsx}" --max-warnings=0</td></tr>
+                <tr><td>lint:fix</td><td>eslint "src/**/*.{js,jsx,ts,tsx}" --fix</td></tr>
+                <tr><td>format</td><td>prettier --write "src/**/*.{js,jsx,ts,tsx,json,css,md}"</td></tr>
+                <tr><td>typecheck</td><td>tsc --noEmit</td></tr>
+                <tr><td>test</td><td>vitest run</td></tr>
+                <tr><td>test:watch</td><td>vitest</td></tr>
+                <tr><td>test:coverage</td><td>vitest run --coverage</td></tr>
+                <tr><td>test:ui</td><td>playwright test</td></tr>
+                <tr><td>analyze</td><td>vite build --mode production --report</td></tr>
+                <tr><td>docs</td><td>typedoc --options typedoc.json</td></tr>
+                <tr><td>i18n:extract</td><td>i18next-scanner --config i18next-scanner.config.js</td></tr>
+                <tr><td>i18n:compile</td><td>i18next-conv -s src/locales -t public/locales</td></tr>
+                <tr><td>prepare</td><td>husky install</td></tr>
+                <tr><td>precommit</td><td>lint-staged</td></tr>
+                <tr><td>commitmsg</td><td>commitlint -E HUSKY_GIT_PARAMS</td></tr>
+                <tr><td>release</td><td>semantic-release</td></tr>
+                <tr><td>ci</td><td>npm run lint && npm run test && npm run build:prod</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Dependencies</h2>
+        <table>
+            <thead><tr><th>package</th><th>version</th></tr></thead>
+            <tbody>
+                <tr><td>react</td><td>^18.2.0</td></tr>
+                <tr><td>react-dom</td><td>^18.2.0</td></tr>
+                <tr><td>react-router-dom</td><td>^6.14.1</td></tr>
+                <tr><td>axios</td><td>^1.4.0</td></tr>
+                <tr><td>howler</td><td>^2.2.3</td></tr>
+                <tr><td>quran-json</td><td>^1.0.0</td></tr>
+                <tr><td>react-player</td><td>^2.12.0</td></tr>
+                <tr><td>i18next</td><td>^23.0.0</td></tr>
+                <tr><td>react-i18next</td><td>^13.0.0</td></tr>
+                <tr><td>dayjs</td><td>^1.11.0</td></tr>
+                <tr><td>clsx</td><td>^1.2.1</td></tr>
+                <tr><td>zustand</td><td>^4.3.0</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Dev Dependencies</h2>
+        <table>
+            <thead><tr><th>package</th><th>version</th></tr></thead>
+            <tbody>
+                <tr><td>vite</td><td>^5.0.0</td></tr>
+                <tr><td>@vitejs/plugin-react</td><td>^4.0.0</td></tr>
+                <tr><td>eslint</td><td>^8.44.0</td></tr>
+                <tr><td>eslint-plugin-react</td><td>^7.32.0</td></tr>
+                <tr><td>eslint-plugin-jsx-a11y</td><td>^6.7.1</td></tr>
+                <tr><td>eslint-plugin-import</td><td>^2.30.0</td></tr>
+                <tr><td>eslint-config-airbnb</td><td>^19.0.4</td></tr>
+                <tr><td>prettier</td><td>^2.8.8</td></tr>
+                <tr><td>husky</td><td>^8.0.0</td></tr>
+                <tr><td>lint-staged</td><td>^13.0.0</td></tr>
+                <tr><td>@commitlint/cli</td><td>^17.6.0</td></tr>
+                <tr><td>@commitlint/config-conventional</td><td>^17.6.0</td></tr>
+                <tr><td>semantic-release</td><td>^22.0.0</td></tr>
+                <tr><td>cross-env</td><td>^7.0.3</td></tr>
+                <tr><td>rimraf</td><td>^5.0.0</td></tr>
+                <tr><td>typescript</td><td>^5.2.0</td></tr>
+                <tr><td>vitest</td><td>^1.0.0</td></tr>
+                <tr><td>@testing-library/react</td><td>^14.0.0</td></tr>
+                <tr><td>playwright</td><td>^1.40.0</td></tr>
+                <tr><td>typedoc</td><td>^0.25.0</td></tr>
+                <tr><td>i18next-scanner</td><td>^4.0.0</td></tr>
+                <tr><td>i18next-conv</td><td>^1.0.0</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Peer Dependencies</h2>
+        <ul><li>react: &gt;=18.0.0</li></ul>
+    </section>
+
+    <section>
+        <h2>Lint-staged & Husky</h2>
+        <div>
+            <strong>lint-staged</strong>
+            <pre>{
+    "*.{js,jsx,ts,tsx}": [
+        "eslint --fix",
+        "prettier --write"
+    ],
+    "*.{json,md,css,scss}": [
+        "prettier --write"
+    ]
+}</pre>
+            <strong>husky hooks</strong>
+            <pre>{
+    "pre-commit": "lint-staged",
+    "commit-msg": "commitlint -E HUSKY_GIT_PARAMS"
+}</pre>
+        </div>
+    </section>
+
+    <section>
+        <h2>Commitlint</h2>
+        <pre>{
+    "extends": [
+        "@commitlint/config-conventional"
+    ]
+}</pre>
+    </section>
+
+    <section>
+        <h2>ESLint Configuration</h2>
+        <pre>{
+    "root": true,
+    "env": {
+        "browser": true,
+        "es2021": true,
+        "node": true,
+        "jest": true
+    },
+    "extends": [
+        "airbnb",
+        "plugin:react/recommended",
+        "plugin:jsx-a11y/recommended",
+        "prettier"
+    ],
+    "parserOptions": {
+        "ecmaVersion": 2021,
+        "sourceType": "module",
+        "ecmaFeatures": { "jsx": true }
+    },
+    "rules": {
+        "react/react-in-jsx-scope": "off",
+        "import/extensions": ["error","ignorePackages",{"js":"never","jsx":"never","ts":"never","tsx":"never"}],
+        "no-console": ["warn",{"allow":["warn","error"]}],
+        "max-len": ["warn",{"code":120}]
+    },
+    "settings": { "react": { "version": "detect" } }
+}</pre>
+    </section>
+
+    <section>
+        <h2>Prettier</h2>
+        <pre>{
+    "printWidth": 100,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "semi": true,
+    "bracketSpacing": true,
+    "arrowParens": "always"
+}</pre>
+    </section>
+
+    <section>
+        <h2>Browserslist</h2>
+        <ul>
+            <li>defaults</li>
+            <li>not IE 11</li>
+            <li>maintained node versions</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Typedoc</h2>
+        <pre>{
+    "entryPoints": ["src/index.ts"],
+    "out": "docs/api",
+    "exclude": ["**/__tests__/**","**/*.test.ts"],
+    "tsconfig": "tsconfig.json"
+}</pre>
+    </section>
+
+    <section>
+        <h2>Release Configuration (semantic-release)</h2>
+        <pre>{
+    "branches": [
+        "main",
+        { "name": "beta", "prerelease": true }
+    ],
+    "plugins": [
+        "@semantic-release/commit-analyzer",
+        "@semantic-release/release-notes-generator",
+        "@semantic-release/changelog",
+        "@semantic-release/npm",
+        "@semantic-release/github"
+    ]
+}</pre>
+    </section>
+
+</body>
+</html>
